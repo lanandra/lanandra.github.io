@@ -1,0 +1,7 @@
+main:
+  - title: "By year"
+    url: /years/
+  - title: "By type"
+    url: /types/
+  - title: "By topic"
+    url: /topics/

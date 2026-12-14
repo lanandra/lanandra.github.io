@@ -1,0 +1,77 @@
+title: "Luthfi Anandra"
+subtitle: "Community contributions"
+description: "Blogs, talks, code and other contributions to the tech community by Luthfi Anandra."
+locale: en
+url: "https://lanandra.github.io"
+repository: "lanandra/lanandra.github.io"
+timezone: Asia/Jakarta
+
+# Pinned: the theme only changes when this version number is changed.
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: default
+search: true
+
+markdown: kramdown
+permalink: /:categories/:title/
+paginate: 10
+paginate_path: /page:num/
+
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-remote-theme
+
+author:
+  name: "Luthfi Anandra"
+  bio: "AWS Community Builder"
+  location: "Indonesia"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/luthfi-anandra/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/lanandra"
+
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/lanandra"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      show_date: true
+      read_time: false
+      comments: false
+      share: false
+      related: false
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+category_archive:
+  type: liquid
+  path: /types/
+tag_archive:
+  type: liquid
+  path: /topics/
